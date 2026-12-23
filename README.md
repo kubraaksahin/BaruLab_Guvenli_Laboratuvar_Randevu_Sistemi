@@ -1,6 +1,3 @@
-
-Laboratuvar tanıtımı, cihaz/talep yönetimi, rol tabanlı paneller ve güvenlik denetimi/yedekleme araçları sunan tam yığın bir web uygulaması.
-
 # BaruLab — Güvenli Laboratuvar Tanıtım ve Hizmet Alımı Başvuru Sistemi
 
 Siber Güvenlik dersi projesi. Bartın Üniversitesi Mühendislik, Mimarlık ve Tasarım Fakültesi
